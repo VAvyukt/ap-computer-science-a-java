@@ -1,0 +1,12 @@
+#BlueJ class context
+#Wed Dec 23 08:02:29 CST 2026
+comment0.target=Timer
+comment1.params=args
+comment1.target=void main(java.lang.String[])
+comment2.target=Timer()
+comment3.params=noise time
+comment3.target=Timer(java.lang.String, int)
+comment4.params=time
+comment4.target=void setTime(int)
+comment5.target=java.lang.String runTimer()
+numComments=6

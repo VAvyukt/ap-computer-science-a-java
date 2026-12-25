@@ -1,0 +1,13 @@
+#BlueJ class context
+#Thu Dec 24 17:43:28 CST 2026
+comment0.target=Both
+comment1.params=args
+comment1.target=void main(java.lang.String[])
+comment2.params=a b
+comment2.target=int multiply(int, int)
+comment3.params=msg
+comment3.target=void printMsg(java.lang.String)
+comment4.params=a
+comment4.target=double demo(int)
+comment5.target=Both()
+numComments=6

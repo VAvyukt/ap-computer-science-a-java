@@ -1,0 +1,13 @@
+#BlueJ class context
+#Wed Dec 23 08:34:12 CST 2026
+comment0.target=FireWorks
+comment1.params=args
+comment1.target=void main(java.lang.String[])
+comment2.params=timer sound explosion
+comment2.target=FireWorks(int, java.lang.String, int)
+comment3.params=newNoise
+comment3.target=java.lang.String changeNoise(java.lang.String)
+comment4.params=newFuse
+comment4.target=void changeFuse(int)
+comment5.target=void light()
+numComments=6
